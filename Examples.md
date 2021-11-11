@@ -1,4 +1,4 @@
-### 1. Simple text replacement (Jinja)
+### 1. Jinja
 Assuming the following data
 ```json
 {
@@ -39,7 +39,7 @@ After
     </div>
 ```
 
-### 2. Simple text replacement (ejs)
+### 2. EJS
 ```ejs
 OK, so have fun! :D
 -------------------
