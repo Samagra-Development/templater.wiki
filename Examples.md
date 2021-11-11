@@ -39,4 +39,41 @@ After
     </div>
 ```
 
-### 1. Simple text replacement ()
+### 2. Simple text replacement (ejs)
+```ejs
+OK, so have fun! :D
+-------------------
+<%
+    var fruits = ["Apple", "Pear", "Orange", "Lemon"]
+      , random = " ".repeat(4).split("").map(x => Math.random())
+      ;
+%>
+
+These fruits are amazing:
+<% for(var i = 0; i < fruits.length; ++i) {%>
+  - <%=fruits[i]%>s<% } %>
+
+Let's see some random numbers:
+
+<% random.forEach((c, i) => {
+%> <%=c.toFixed(3) + ((i + 1) % 2 === 0 ? "\n": "") %><%});%>
+```
+
+After
+```
+OK, so have fun! :D
+-------------------
+
+
+These fruits are amazing:
+
+  - Apples
+  - Pears
+  - Oranges
+  - Lemons
+
+Let's see some random numbers:
+
+ 0.045 0.118
+ 0.264 0.485
+```
