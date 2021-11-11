@@ -39,7 +39,8 @@ After
     </div>
 ```
 
-### 2. EJS
+### 2. EJS 
+Before (You can use the live playground example below [here](https://ionicabizau.github.io/ejs-playground/))
 ```ejs
 OK, so have fun! :D
 -------------------
